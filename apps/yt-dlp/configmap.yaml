@@ -54,7 +54,7 @@ data:
       --break-per-input \
       --ignore-errors \
       --sponsorblock-remove default,-filler \
-      --dateafter now-7days --match-filter "duration>120" \
+      --dateafter now-7days --match-filter "duration>60" \
       --cookies /data/cookies.txt \
       --download-archive /data/archivchannelmp3.txt \
       --paths home:/music \
